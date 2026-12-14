@@ -294,36 +294,19 @@
    ]
   },
   {
-   "titulo": "Treinamentos presenciais NR 35 e NR 10 (Duo e Aptos): duas versões",
+   "titulo": "Calendário de treinamento 01/2027 (NR 35 e NR 10)",
    "quem": "Duas versões da mesma divulgação: uma com destaque da Duo (para a Larissa) e outra com destaque da Aptos (correção do Gabriel).",
    "notas": [
-    "Versão Duo (para a Larissa): NR 35 em 13/01/2027 e NR 10 em 14/01/2027, uma arte por treinamento, contato da Duo. Não mexer.",
     "Versão Aptos (para o Gabriel): calendário 01/2027 numa arte só, Aptos em destaque, Duo menor com @duo_sst, contato Aptos Pedro Leopoldo, Maria Eduarda: (31) 97230-2858."
    ],
    "imgs": [
     {
-     "src": "pedidos/nr35-feed-duo-aptos.jpg",
-     "nome": "Versão Duo (para a Larissa): NR 35 feed"
-    },
-    {
-     "src": "pedidos/nr35-story-duo-aptos.jpg",
-     "nome": "Versão Duo (para a Larissa): NR 35 story"
-    },
-    {
-     "src": "pedidos/nr10-feed-duo-aptos.jpg",
-     "nome": "Versão Duo (para a Larissa): NR 10 feed"
-    },
-    {
-     "src": "pedidos/nr10-story-duo-aptos.jpg",
-     "nome": "Versão Duo (para a Larissa): NR 10 story"
-    },
-    {
      "src": "pedidos/calendario-treinamento-01-2027-feed-aptos-duo.jpg",
-     "nome": "Versão Aptos (para o Gabriel): calendário 01/2027 feed"
+     "nome": "calendário 01/2027 feed"
     },
     {
      "src": "pedidos/calendario-treinamento-01-2027-story-aptos-duo.jpg",
-     "nome": "Versão Aptos (para o Gabriel): calendário 01/2027 story"
+     "nome": "calendário 01/2027 story"
     }
    ]
   }
