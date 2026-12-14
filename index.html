@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posts de dezembro Aptos e AST</title>
+<meta name="claude:search" content="Página de conferência com o pacote de posts de 14 a 31 de dezembro de duas empresas de saúde e segurança do trabalho. Mostra o calendário com arte do feed, arte do story, legenda e hashtags de cada dia, os modelos de story, o guia de stories diários e uma aba com pedidos avulsos de artes (placa de avaliação, comunicado de horário e treinamentos). Funciona como uma grade de conteúdo ou calendário editorial.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#5b6470,#a3acb6);--line:light-dark(#e3e6ea,#2a3038);--hi:#ffd84a;--card:light-dark(#f6f7f8,#171c22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px 16px 8px;max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 10px;font-weight:800}
+.sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{max-width:1240px;margin:auto;padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap}
+nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700}
+nav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{max-width:1240px;margin:auto;padding:16px}
+.cab{background:var(--hi);color:#101418;border-radius:14px;padding:16px 18px;white-space:pre-wrap;font-size:15px;margin:8px 0 22px}
+h2{font-size:28px;line-height:1.1;margin:30px 0 12px}
+.post{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr) minmax(0,1.3fr);gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:start}
+.post img{width:100%;border-radius:10px;display:block;background:var(--card)}
+.dt{font-weight:800;font-size:20px;margin:0}
+.tema{font-weight:700;margin:4px 0}
+.obj{color:var(--mut);font-size:14px;margin:0 0 10px}
+.leg{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;font-size:15px;margin:0}
+.hash{color:var(--mut);font-size:14px;margin:8px 0}
+button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 15px Manrope,sans-serif;cursor:pointer}
+button:focus-visible,nav a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.peds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin:12px 0}.peds figure{margin:0}.peds img{width:100%;border-radius:10px;display:block}.peds figcaption{font-size:13px;color:var(--mut);margin-top:4px;overflow-wrap:anywhere}.nota{margin:4px 0}.st{font-size:14px;margin:8px 0;padding:8px 10px;border-left:4px solid var(--hi);background:var(--card);border-radius:6px}
+.mods{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.mods img{width:200px;flex:none;border-radius:10px;scroll-snap-align:start}
+iframe{width:100%;height:80vh;border:1px solid var(--line);border-radius:12px;background:#fff}
+@media(max-width:760px){.post{grid-template-columns:minmax(0,1fr) minmax(0,.62fr)}.post .txt{grid-column:1/-1}}
+</style></head><body>
+<header><h1>Posts de dezembro: Aptos e AST</h1>
+<p class="sub">De 14 a 31/12: 8 posts de feed e 8 stories próprios por empresa, com legenda pronta, mais os modelos e o guia de stories diários. Na terceira aba, os pedidos avulsos da Duo e da Aptos. Nada foi postado.</p></header>
+<nav><div><a href="#aptos" id="t-aptos">Aptos Ocupacional</a><a href="#ast" id="t-ast">AST Engenharia de Segurança</a><a href="#duo-aptos" id="t-duo-aptos">Pedidos Duo / Aptos</a></div></nav>
+<main id="m"><p>Carregando…</p></main>
+<script>
+{
+const nomes={aptos:"Aptos Ocupacional",ast:"AST Engenharia de Segurança"};
+let D=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function draw(){
+  if(!D)return;
+  const k=location.hash==="#ast"?"ast":location.hash==="#duo-aptos"?"duo-aptos":"aptos";
+  for(const x of ["aptos","ast","duo-aptos"])document.getElementById("t-"+x).classList.toggle("on",x===k);
+  const m=document.getElementById("m");
+  if(k==="duo-aptos"){m.innerHTML=D.pedidos.map(p=>`<h2>${esc(p.titulo)}</h2><p class="sub">${esc(p.quem)}</p>${p.notas.map(n=>`<p class="nota">• ${esc(n)}</p>`).join("")}<div class="peds">${p.imgs.map(i=>`<figure><img src="${i.src}" alt="${esc(i.nome)}" loading="lazy"><figcaption>${esc(i.nome)}</figcaption></figure>`).join("")}</div>`).join("");return}
+  const d=D[k];
+  m.innerHTML=`<div class="cab">${esc(d.cab)}</div><h2>Calendário</h2>`+
+  d.posts.map((p,i)=>`<article class="post"><img src="${p.imgs[0]}" alt="Feed ${esc(p.data)}" loading="lazy"><img src="${p.imgs[1]||p.imgs[0]}" alt="Story ${esc(p.data)}" loading="lazy">
+  <div class="txt"><p class="dt">${esc(p.data)} · ${esc(p.dia)}</p><p class="tema">${esc(p.tema)}</p><p class="obj">${esc(p.obj)}</p>${p.story?`<p class="st"><b>Story:</b> ${esc(p.story)}</p>`:""}
+  <p class="leg" id="l${i}">${esc(p.legenda)}\n\n${esc(p.hashtags)}</p><p><button data-i="${i}">Copiar legenda</button></p></div></article>`).join("")+
+  `<h2>Modelos de story</h2><div class="mods">${d.modelos.map(s=>`<img src="${s}" alt="Modelo de story" loading="lazy">`).join("")}</div>
+  <h2>Guia de stories diários</h2><iframe src="${k}/guia/guia.html" title="Guia de stories ${esc(nomes[k])}"></iframe>`;
+}
+document.addEventListener("click",async e=>{const b=e.target.closest("button[data-i]");if(!b)return;
+  try{await navigator.clipboard.writeText(document.getElementById("l"+b.dataset.i).textContent);b.textContent="Copiada"}catch(_){b.textContent="Selecione e copie"}});
+addEventListener("hashchange",draw);
+fetch("dados.json").then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{document.getElementById("m").textContent="Não foi possível carregar os dados."});
+}
+</script></body></html>

@@ -1,0 +1,323 @@
+{
+ "aptos": {
+  "cab": "CALENDÁRIO DE POSTS: APTOS OCUPACIONAL | 14 a 31 de dezembro de 2026\n\n3 posts de feed por semana (1080x1350) e, no mesmo dia, 1 story próprio (1080x1920). O story tem o mesmo tema do feed, mas é outra peça: outra foto e uma interação (enquete, quiz, caixinha ou barra de emoji).\nO ADESIVO NÃO ESTÁ NO PNG: no Instagram, coloque o adesivo indicado em cada dia na área livre marcada com as setas (ex.: \"RESPONDA NA ENQUETE\"), sem cobrir texto nem rosto.\nContato nas artes: Sete Lagoas, Gabriela: (31) 99060-2388 | Pedro Leopoldo, Maria Eduarda: (31) 97230-2858\nPromoção ativa: Promoção de Natal: 30% OFF na 1ª mensalidade (Gestão de Saúde e Segurança do Trabalho com desconto de Natal), válida para 12/2026.\nNada foi postado nem enviado. O João aprova e a empresa posta.\n\nCONFIRMAR COM A EMPRESA ANTES DE POSTAR:\n 1. Horário de atendimento em 24/12, 25/12, 31/12 e 01/01 (as artes não citam horário).\n 2. Se a promoção continua valendo até o fim de 12/2026 e se tem regra (só contrato novo, mínimo de vidas ou funcionários, unidades participantes).\n 3. Instagram: o @ da empresa pra marcar nas legendas (não temos).\n 4. Fotos: as pessoas das artes são geradas por IA (Creative Box); trocar por fotos reais da equipe se houver.",
+  "posts": [
+   {
+    "data": "14/12",
+    "dia": "segunda",
+    "tema": "Promoção de Natal: 30% OFF na 1ª mensalidade",
+    "obj": "Gerar pedido de contato de empresas com a oferta ativa",
+    "story": "enquete sobre ter gestão de SST, com a promoção de 30% OFF. Título na arte: \"SUA EMPRESA JÁ TEM GESTÃO DE SST?\".",
+    "legenda": "",
+    "hashtags": "#aptosocupacional #medicinadotrabalho #saudeocupacional #aso #pcmso #setelagoas #pedroleopoldo #matozinhos",
+    "imgs": [
+     "aptos/img/2026-12-14_aptos_feed_promo-natal-30off.jpg",
+     "aptos/img/2026-12-14_aptos_story_promo-natal-30off.jpg"
+    ]
+   },
+   {
+    "data": "16/12",
+    "dia": "quarta",
+    "tema": "Dezembro Laranja: proteção do sol no trabalho a céu aberto",
+    "obj": "Autoridade e salvamentos (dica de saúde do trabalho)",
+    "story": "\"você sabia\" sobre o horário de sol mais forte, com barra de emoji. Título na arte: \"O SOL MAIS FORTE VAI DAS 10H ÀS 16H\".",
+    "legenda": "",
+    "hashtags": "#dezembrolaranja #cancerdepele #saudedotrabalhador #medicinadotrabalho #aptosocupacional #setelagoas #pedroleopoldo",
+    "imgs": [
+     "aptos/img/2026-12-16_aptos_feed_dezembro-laranja-sol.jpg",
+     "aptos/img/2026-12-16_aptos_story_dezembro-laranja-sol.jpg"
+    ]
+   },
+   {
+    "data": "18/12",
+    "dia": "sexta",
+    "tema": "Exames ocupacionais em dia antes das férias coletivas",
+    "obj": "Gerar agendamento de ASO periódico no fim do ano",
+    "story": "caixinha de dúvidas sobre ASO. Título na arte: \"DÚVIDA SOBRE ASO? PERGUNTE AQUI\".",
+    "legenda": "",
+    "hashtags": "#aso #exameocupacional #medicinadotrabalho #saudeocupacional #rh #aptosocupacional #setelagoas #pedroleopoldo",
+    "imgs": [
+     "aptos/img/2026-12-18_aptos_feed_exames-antes-das-ferias.jpg",
+     "aptos/img/2026-12-18_aptos_story_exames-antes-das-ferias.jpg"
+    ]
+   },
+   {
+    "data": "21/12",
+    "dia": "segunda",
+    "tema": "Calor no trabalho: água, sombra e sinais de alerta (verão começa hoje, 17h50)",
+    "obj": "Dica útil e compartilhável",
+    "story": "checklist dos sinais de alerta do calor + enquete. Título na arte: \"SINAIS DE ALERTA DO CALOR\".",
+    "legenda": "",
+    "hashtags": "#calornotrabalho #verao #hidratacao #saudedotrabalhador #medicinadotrabalho #aptosocupacional #setelagoas",
+    "imgs": [
+     "aptos/img/2026-12-21_aptos_feed_calor-no-trabalho.jpg",
+     "aptos/img/2026-12-21_aptos_story_calor-no-trabalho.jpg"
+    ]
+   },
+   {
+    "data": "23/12",
+    "dia": "quarta",
+    "tema": "Dezembro Vermelho: prevenção ao HIV e respeito no trabalho",
+    "obj": "Autoridade e responsabilidade social",
+    "story": "\"você sabia\": teste de HIV grátis e sigiloso no SUS + enquete. Título na arte: \"O TESTE DE HIV É GRÁTIS E SIGILOSO\".",
+    "legenda": "",
+    "hashtags": "#dezembrovermelho #prevencao #hiv #saudedotrabalhador #medicinadotrabalho #aptosocupacional",
+    "imgs": [
+     "aptos/img/2026-12-23_aptos_feed_dezembro-vermelho-respeito.jpg",
+     "aptos/img/2026-12-23_aptos_story_dezembro-vermelho-respeito.jpg"
+    ]
+   },
+   {
+    "data": "25/12",
+    "dia": "sexta",
+    "tema": "Feliz Natal",
+    "obj": "Relacionamento",
+    "story": "caixinha de recados de Natal. Título na arte: \"MANDA SEU RECADO DE NATAL PRA APTOS\".",
+    "legenda": "",
+    "hashtags": "#feliznatal #aptosocupacional #saudeocupacional #setelagoas #pedroleopoldo",
+    "imgs": [
+     "aptos/img/2026-12-25_aptos_feed_feliz-natal.jpg",
+     "aptos/img/2026-12-25_aptos_story_feliz-natal.jpg"
+    ]
+   },
+   {
+    "data": "28/12",
+    "dia": "segunda",
+    "tema": "Planejamento 2027: levantar vencimentos de ASO e PCMSO",
+    "obj": "Gerar contato de empresas no começo de janeiro",
+    "story": "checklist do que conferir antes de janeiro + enquete. Título na arte: \"ANTES DE JANEIRO, CONFIRA\".",
+    "legenda": "",
+    "hashtags": "#aso #pcmso #medicinadotrabalho #saudeocupacional #rh #aptosocupacional #setelagoas #pedroleopoldo",
+    "imgs": [
+     "aptos/img/2026-12-28_aptos_feed_aso-pcmso-2027.jpg",
+     "aptos/img/2026-12-28_aptos_story_aso-pcmso-2027.jpg"
+    ]
+   },
+   {
+    "data": "31/12",
+    "dia": "quinta",
+    "tema": "Feliz 2027",
+    "obj": "Relacionamento",
+    "story": "caixinha \"meta de saúde pra 2027\". Título na arte: \"QUAL SUA META DE SAÚDE PRA 2027?\".",
+    "legenda": "",
+    "hashtags": "#feliz2027 #aptosocupacional #saudeocupacional #setelagoas #pedroleopoldo",
+    "imgs": [
+     "aptos/img/2026-12-31_aptos_feed_feliz-2027.jpg",
+     "aptos/img/2026-12-31_aptos_story_feliz-2027.jpg"
+    ]
+   }
+  ],
+  "modelos": [
+   "aptos/img/modelo-1-caixinha-Aptos.jpg",
+   "aptos/img/modelo-2-enquete-Aptos.jpg",
+   "aptos/img/modelo-3-quiz-NR-Aptos.jpg",
+   "aptos/img/modelo-4-contagem-regressiva-Aptos.jpg",
+   "aptos/img/modelo-5-antes-e-depois-Aptos.jpg",
+   "aptos/img/modelo-6-repost-Aptos.jpg"
+  ]
+ },
+ "ast": {
+  "cab": "CALENDÁRIO DE POSTS: AST ENGENHARIA DE SEGURANÇA | 14 a 31 de dezembro de 2026\n\n3 posts de feed por semana (1080x1350) e, no mesmo dia, 1 story próprio (1080x1920). O story tem o mesmo tema do feed, mas é outra peça: outra foto e uma interação (enquete, quiz, caixinha ou barra de emoji).\nO ADESIVO NÃO ESTÁ NO PNG: no Instagram, coloque o adesivo indicado em cada dia na área livre marcada com as setas (ex.: \"RESPONDA NA ENQUETE\"), sem cobrir texto nem rosto.\nContato nas artes: Comercial AST, Patricia: (31) 99868-6791\nPromoção ativa: Treinamento de EPI de graça? Entre em contato conosco (válido para 12/2026).\nNada foi postado nem enviado. O João aprova e a empresa posta.\n\nCONFIRMAR COM A EMPRESA ANTES DE POSTAR:\n 1. Horário de atendimento em 24/12, 25/12, 31/12 e 01/01 (as artes não citam horário).\n 2. Se a promoção do treinamento de EPI tem regra (turma única, presencial na empresa, limite de pessoas, prazo).\n 3. Instagram: o @ da empresa pra marcar nas legendas (não temos).\n 4. Fotos: as pessoas das artes são geradas por IA (Creative Box); trocar por fotos reais da equipe se houver.",
+  "posts": [
+   {
+    "data": "14/12",
+    "dia": "segunda",
+    "tema": "Treinamento de EPI de graça (promoção de dezembro)",
+    "obj": "Gerar contato de empresas com a oferta ativa",
+    "story": "enquete \"sua equipe sabe guardar o EPI?\" com a promoção. Título na arte: \"SUA EQUIPE SABE GUARDAR O EPI?\".",
+    "legenda": "",
+    "hashtags": "#astengenharia #segurancadotrabalho #nr6 #epi #treinamentoepi #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-14_ast_feed_treinamento-epi-gratis.jpg",
+     "ast/img/2026-12-14_ast_story_treinamento-epi-gratis.jpg"
+    ]
+   },
+   {
+    "data": "16/12",
+    "dia": "quarta",
+    "tema": "Decoração de fim de ano no alto: trabalho em altura (NR-35)",
+    "obj": "Autoridade e alerta prático",
+    "story": "quiz da NR-35 (a partir de quantos metros). Título na arte: \"TRABALHO EM ALTURA COMEÇA A PARTIR DE...\".",
+    "legenda": "",
+    "hashtags": "#nr35 #trabalhoemaltura #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-16_ast_feed_trabalho-em-altura-decoracao.jpg",
+     "ast/img/2026-12-16_ast_story_trabalho-em-altura-decoracao.jpg"
+    ]
+   },
+   {
+    "data": "18/12",
+    "dia": "sexta",
+    "tema": "Extintor: qual usar em cada tipo de fogo",
+    "obj": "Conteúdo salvável e útil pra equipe",
+    "story": "quiz do extintor certo pro fogo elétrico. Título na arte: \"FOGO NO QUADRO ELÉTRICO: QUAL EXTINTOR?\".",
+    "legenda": "",
+    "hashtags": "#extintor #prevencaodeincendio #brigadadeincendio #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-18_ast_feed_extintor-cada-fogo.jpg",
+     "ast/img/2026-12-18_ast_story_extintor-cada-fogo.jpg"
+    ]
+   },
+   {
+    "data": "21/12",
+    "dia": "segunda",
+    "tema": "Confraternização da empresa com segurança (álcool e direção)",
+    "obj": "Dica de responsabilidade social, alcance",
+    "story": "enquete \"como você volta da festa da firma?\". Título na arte: \"COMO VOCÊ VOLTA DA FESTA DA FIRMA?\".",
+    "legenda": "",
+    "hashtags": "#confraternizacao #segurancadotrabalho #sedirigirnaobeba #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-21_ast_feed_confraternizacao-segura.jpg",
+     "ast/img/2026-12-21_ast_story_confraternizacao-segura.jpg"
+    ]
+   },
+   {
+    "data": "23/12",
+    "dia": "quarta",
+    "tema": "Natal na empresa: enfeites e fiação elétrica",
+    "obj": "Dica prática e compartilhável",
+    "story": "\"você sabia\" do benjamim sobrecarregado + barra de emoji. Título na arte: \"BENJAMIM LOTADO PODE PEGAR FOGO\".",
+    "legenda": "",
+    "hashtags": "#natal #segurancaeletrica #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-23_ast_feed_natal-fiacao.jpg",
+     "ast/img/2026-12-23_ast_story_natal-fiacao.jpg"
+    ]
+   },
+   {
+    "data": "25/12",
+    "dia": "sexta",
+    "tema": "Feliz Natal: o melhor presente é voltar pra casa",
+    "obj": "Relacionamento",
+    "story": "enquete sobre plantão no Natal. Título na arte: \"TEM GENTE DE PLANTÃO NO NATAL?\".",
+    "legenda": "",
+    "hashtags": "#feliznatal #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-25_ast_feed_feliz-natal.jpg",
+     "ast/img/2026-12-25_ast_story_feliz-natal.jpg"
+    ]
+   },
+   {
+    "data": "28/12",
+    "dia": "segunda",
+    "tema": "Parada de fim de ano: manutenção com máquina desligada e bloqueada (NR-12)",
+    "obj": "Autoridade técnica e contato de indústrias",
+    "story": "quiz do bloqueio na manutenção. Título na arte: \"NA MANUTENÇÃO, A MÁQUINA FICA...\".",
+    "legenda": "",
+    "hashtags": "#nr12 #bloqueioeetiquetagem #manutencao #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-28_ast_feed_parada-manutencao-bloqueio.jpg",
+     "ast/img/2026-12-28_ast_story_parada-manutencao-bloqueio.jpg"
+    ]
+   },
+   {
+    "data": "31/12",
+    "dia": "quinta",
+    "tema": "Feliz 2027: zero acidente",
+    "obj": "Relacionamento",
+    "story": "\"você sabia\" de segurança com fogos na virada + barra de emoji. Título na arte: \"FOGO DE ARTIFÍCIO QUE FALHOU NÃO SE REACENDE\".",
+    "legenda": "",
+    "hashtags": "#feliz2027 #zeroacidente #segurancadotrabalho #astengenharia #setelagoas",
+    "imgs": [
+     "ast/img/2026-12-31_ast_feed_feliz-2027.jpg",
+     "ast/img/2026-12-31_ast_story_feliz-2027.jpg"
+    ]
+   }
+  ],
+  "modelos": [
+   "ast/img/modelo-1-caixinha-AST.jpg",
+   "ast/img/modelo-2-enquete-AST.jpg",
+   "ast/img/modelo-3-quiz-NR-AST.jpg",
+   "ast/img/modelo-4-contagem-regressiva-AST.jpg",
+   "ast/img/modelo-5-antes-e-depois-AST.jpg",
+   "ast/img/modelo-6-repost-AST.jpg"
+  ]
+ },
+ "pedidos": [
+  {
+   "titulo": "Placa Nos avalie no Google (Aptos)",
+   "quem": "Pedido da Aptos: placa de mesa com QR de avaliação, uma por unidade.",
+   "notas": [
+    "Sete Lagoas (R. Teófilo Otoni, 426): QR leva ao link de avaliação real da unidade, testado.",
+    "Pedro Leopoldo (R. Amando Filho, 19): QR leva ao link de avaliação real da unidade, testado.",
+    "Arquivo de impressão: 10x15 cm, 3 mm de sangria, 300 dpi (PDF e PNG na pasta clientes/pedidos-14-12/1-placa-google-aptos)."
+   ],
+   "imgs": [
+    {
+     "src": "pedidos/placa-google-aptos-sete-lagoas-10x15cm-sangria3mm-300dpi.jpg",
+     "nome": "placa-google-aptos-sete-lagoas-10x15cm-sangria3mm-300dpi.png"
+    },
+    {
+     "src": "pedidos/placa-google-aptos-pedro-leopoldo-10x15cm-sangria3mm-300dpi.jpg",
+     "nome": "placa-google-aptos-pedro-leopoldo-10x15cm-sangria3mm-300dpi.png"
+    },
+    {
+     "src": "pedidos/MOCKUP-placa-google-aptos-sete-lagoas.jpg",
+     "nome": "MOCKUP-placa-google-aptos-sete-lagoas.png"
+    },
+    {
+     "src": "pedidos/MOCKUP-placa-google-aptos-pedro-leopoldo.jpg",
+     "nome": "MOCKUP-placa-google-aptos-pedro-leopoldo.png"
+    }
+   ]
+  },
+  {
+   "titulo": "Informativo: fim da escala 6x1 (Aptos, Nexo e AST)",
+   "quem": "Pedido do Gabriel: trocar o primeiro parágrafo pela frase curta. O resto da arte ficou igual ao original.",
+   "notas": [
+    "Novo primeiro parágrafo: Carga horária alterada para 42 horas até o final de 2027.",
+    "Arquivo em alta: clientes/pedidos-14-12/4-informativo-42h."
+   ],
+   "imgs": [
+    {
+     "src": "pedidos/informativo-42h-aptos-nexo-ast.jpg",
+     "nome": "Informativo 42 horas (feed)"
+    }
+   ]
+  },
+  {
+   "titulo": "Comunicado: nosso horário mudou (Aptos)",
+   "quem": "Pedido do grupo MTK para todas as clínicas: a partir de 16/12/2026, segunda a sexta.",
+   "notas": [
+    "Horário confirmado: 7h às 17h24, de segunda a sexta, a partir de 16/12/2026.",
+    "Peça única para as 3 unidades: Sete Lagoas, Pedro Leopoldo e Matozinhos."
+   ],
+   "imgs": [
+    {
+     "src": "pedidos/aptos-horario-feed-17h24.jpg",
+     "nome": "aptos-horario-feed-17h24.png"
+    },
+    {
+     "src": "pedidos/aptos-horario-story-17h24.jpg",
+     "nome": "aptos-horario-story-17h24.png"
+    }
+   ]
+  },
+  {
+   "titulo": "Treinamentos presenciais NR 35 e NR 10 (DuoSST)",
+   "quem": "Pedido da Larissa: NR 35 em 13/01/2027 e NR 10 em 14/01/2027, sem horário, com os logos da Duo e da Aptos.",
+   "notas": [
+    "Versão confirmada: Duo + Aptos.",
+    "Contato: (31) 99868-6791 e @duo_sst."
+   ],
+   "imgs": [
+    {
+     "src": "pedidos/nr35-feed-duo-aptos.jpg",
+     "nome": "nr35-feed-duo-aptos.png"
+    },
+    {
+     "src": "pedidos/nr35-story-duo-aptos.jpg",
+     "nome": "nr35-story-duo-aptos.png"
+    },
+    {
+     "src": "pedidos/nr10-feed-duo-aptos.jpg",
+     "nome": "nr10-feed-duo-aptos.png"
+    },
+    {
+     "src": "pedidos/nr10-story-duo-aptos.jpg",
+     "nome": "nr10-story-duo-aptos.png"
+    }
+   ]
+  }
+ ]
+}
